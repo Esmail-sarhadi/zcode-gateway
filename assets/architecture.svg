@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">Architecture</title>
+  <desc id="d">OpenAI and Anthropic clients connect with a client key to the local gateway, which routes across the ZCode account pool to the z.ai coding-plan API. The dashboard and mail worker sit alongside.</desc>
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="1200" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0a0c14"/><stop offset="1" stop-color="#151027"/>
+    </linearGradient>
+    <linearGradient id="aacc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b7cf7"/><stop offset=".5" stop-color="#5eead4"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#171b28"/><stop offset="1" stop-color="#12141d"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#5eead4"/>
+    </marker>
+    <marker id="arrv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#8b7cf7"/>
+    </marker>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#8b7cf7" flood-opacity=".25"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="380" rx="24" fill="url(#abg)"/>
+  <g stroke="#fff" stroke-opacity=".04"><path d="M300 0V380M600 0V380M900 0V380M0 190H1200"/></g>
+
+  <text x="48" y="56" fill="#c9bffb" font-family="Segoe UI,Arial" font-size="14" font-weight="700" letter-spacing="3">HOW IT WIRES TOGETHER</text>
+
+  <!-- clients -->
+  <g filter="url(#soft)">
+    <rect x="48" y="92" width="240" height="86" rx="16" fill="url(#card)" stroke="#242b3d"/>
+    <text x="68" y="122" fill="#eef1f7" font-family="Segoe UI,Arial" font-size="15.5" font-weight="700">OpenAI client</text>
+    <text x="68" y="144" fill="#8b93a7" font-family="Cascadia Code,Consolas,monospace" font-size="12">/v1/chat/completions</text>
+    <text x="68" y="163" fill="#5f6779" font-family="Segoe UI,Arial" font-size="11.5">WorkBuddy · Cursor · any SDK</text>
+
+    <rect x="48" y="200" width="240" height="86" rx="16" fill="url(#card)" stroke="#242b3d"/>
+    <text x="68" y="230" fill="#eef1f7" font-family="Segoe UI,Arial" font-size="15.5" font-weight="700">Anthropic client</text>
+    <text x="68" y="252" fill="#8b93a7" font-family="Cascadia Code,Consolas,monospace" font-size="12">/v1/messages</text>
+    <text x="68" y="271" fill="#5f6779" font-family="Segoe UI,Arial" font-size="11.5">Claude Code · native tools</text>
+  </g>
+
+  <!-- gateway -->
+  <g filter="url(#soft)">
+    <rect x="452" y="118" width="296" height="140" rx="18" fill="#161a2b" stroke="#8b7cf7" stroke-opacity=".65" stroke-width="1.6"/>
+    <rect x="452" y="118" width="296" height="42" rx="18" fill="#8b7cf7" fill-opacity=".14"/>
+    <text x="600" y="145" fill="#c9bffb" text-anchor="middle" font-family="Segoe UI,Arial" font-size="16" font-weight="800">ZCODE GATEWAY</text>
+    <text x="600" y="182" fill="#a5b4fc" text-anchor="middle" font-family="Cascadia Code,Consolas,monospace" font-size="12.5">client key auth · rate limits</text>
+    <text x="600" y="204" fill="#a5b4fc" text-anchor="middle" font-family="Cascadia Code,Consolas,monospace" font-size="12.5">quota-aware router · retries</text>
+    <text x="600" y="226" fill="#a5b4fc" text-anchor="middle" font-family="Cascadia Code,Consolas,monospace" font-size="12.5">/dash web UI · HTML reports</text>
+  </g>
+
+  <!-- pool -->
+  <g>
+    <rect x="812" y="86" width="150" height="56" rx="12" fill="url(#card)" stroke="#2b6346"/>
+    <circle cx="836" cy="114" r="10" fill="#34d399" fill-opacity=".22"/><circle cx="836" cy="114" r="4.5" fill="#34d399"/>
+    <text x="856" y="110" fill="#c9ecd8" font-family="Segoe UI,Arial" font-size="12.5" font-weight="600">acct-1</text>
+    <text x="856" y="126" fill="#5f8f78" font-family="Cascadia Code,Consolas,monospace" font-size="10.5">ready</text>
+    <rect x="812" y="150" width="150" height="56" rx="12" fill="url(#card)" stroke="#2b6346"/>
+    <circle cx="836" cy="178" r="10" fill="#34d399" fill-opacity=".22"/><circle cx="836" cy="178" r="4.5" fill="#34d399"/>
+    <text x="856" y="174" fill="#c9ecd8" font-family="Segoe UI,Arial" font-size="12.5" font-weight="600">acct-2</text>
+    <text x="856" y="190" fill="#5f8f78" font-family="Cascadia Code,Consolas,monospace" font-size="10.5">ready</text>
+    <rect x="812" y="214" width="150" height="56" rx="12" fill="url(#card)" stroke="#4a3a12"/>
+    <circle cx="836" cy="242" r="10" fill="#e3b341" fill-opacity=".22"/><circle cx="836" cy="242" r="4.5" fill="#e3b341"/>
+    <text x="856" y="238" fill="#f3e3b0" font-family="Segoe UI,Arial" font-size="12.5" font-weight="600">acct-3</text>
+    <text x="856" y="254" fill="#96803f" font-family="Cascadia Code,Consolas,monospace" font-size="10.5">cooling</text>
+    <rect x="812" y="278" width="150" height="56" rx="12" fill="#12141d" stroke="#242b3d" stroke-dasharray="5 4"/>
+    <text x="887" y="310" fill="#5f6779" text-anchor="middle" font-family="Segoe UI,Arial" font-size="12.5">+ generator → new</text>
+  </g>
+
+  <!-- z.ai -->
+  <g filter="url(#soft)">
+    <rect x="1012" y="170" width="140" height="70" rx="16" fill="#0d2033" stroke="#1b3a5c"/>
+    <text x="1082" y="200" fill="#9ed2ff" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" font-weight="800">z.ai</text>
+    <text x="1082" y="221" fill="#58a6ff" text-anchor="middle" font-family="Cascadia Code,Consolas,monospace" font-size="11">coding-plan API</text>
+  </g>
+
+  <!-- flows -->
+  <path d="M288 135 C340 135 380 160 452 172" stroke="url(#aacc)" stroke-width="2.4" fill="none" marker-end="url(#arr)"/>
+  <path d="M288 243 C340 243 380 218 452 206" stroke="url(#aacc)" stroke-width="2.4" fill="none" marker-end="url(#arr)"/>
+  <path d="M748 188 C770 188 780 160 812 132" stroke="#8b7cf7" stroke-width="2.2" fill="none" marker-end="url(#arrv)" stroke-dasharray="6 5"/>
+  <path d="M748 216 C780 216 790 196 812 196" stroke="#8b7cf7" stroke-width="2.2" fill="none" marker-end="url(#arrv)" stroke-dasharray="6 5"/>
+  <path d="M748 240 C790 240 800 246 812 248" stroke="#8b7cf7" stroke-width="2.2" fill="none" marker-end="url(#arrv)" stroke-dasharray="6 5"/>
+  <path d="M962 220 L1012 212" stroke="#34d399" stroke-width="2.4" fill="none" marker-end="url(#arr)"/>
+
+  <!-- labels -->
+  <text x="600" y="286" fill="#5f6779" text-anchor="middle" font-family="Segoe UI,Arial" font-size="12">localhost:8788 · Bearer client key</text>
+  <text x="986" y="176" fill="#5f8f78" text-anchor="end" font-family="Segoe UI,Arial" font-size="12" font-weight="600">round-robin / quota-aware</text>
+  <text x="120" y="330" fill="#5f6779" font-family="Segoe UI,Arial" font-size="12">your keys never leave the machine — the gateway holds account tokens, clients only see the local client key</text>
+
+  <path d="M48 356 H1152" stroke="url(#aacc)" stroke-width="2.4" stroke-linecap="round" opacity=".8"/>
+</svg>
