@@ -85,7 +85,7 @@
 
   <!-- labels -->
   <text x="600" y="286" fill="#5f6779" text-anchor="middle" font-family="Segoe UI,Arial" font-size="12">localhost:8788 · Bearer client key</text>
-  <text x="986" y="176" fill="#5f8f78" text-anchor="end" font-family="Segoe UI,Arial" font-size="12" font-weight="600">round-robin / quota-aware</text>
+  <text x="788" y="332" fill="#5f8f78" text-anchor="end" font-family="Segoe UI,Arial" font-size="12" font-weight="600">round-robin / quota-aware →</text>
   <text x="120" y="330" fill="#5f6779" font-family="Segoe UI,Arial" font-size="12">your keys never leave the machine — the gateway holds account tokens, clients only see the local client key</text>
 
   <path d="M48 356 H1152" stroke="url(#aacc)" stroke-width="2.4" stroke-linecap="round" opacity=".8"/>
