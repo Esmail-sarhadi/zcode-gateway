@@ -229,10 +229,6 @@ but the provider's limit still applies, so waiting usually saves quota.
 
 ---
 
-## 🤝 Credits & context
-
-- Upstream project: [B3hnamR/AutoZcoder](https://github.com/B3hnamR/AutoZcoder) — this repo carries that codebase forward with the 3.0.0 dashboard, doctor and report work; the open PR lives [there](https://github.com/B3hnamR/AutoZcoder/pull/7).
-- Maintained by **Esmail Sarhadi** ([@Esmail-sarhadi](https://github.com/Esmail-sarhadi)) — hardware/embedded engineer, builder of [Sana Smart Life](https://esmailsarhadi.mycvresume.ir).
 
 ## 📜 License
 
