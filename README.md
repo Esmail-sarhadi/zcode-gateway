@@ -9,16 +9,16 @@
 OpenAI + Anthropic compatible API over the ZCode coding-plan (GLM-5.4 / GLM-5.3-Flash),
 with an account pool, optional generator, live web dashboard and printable HTML reports.
 
-[![version](https://img.shields.io/badge/v-3.0.0-8b7cf7)](#-quick-start)
+[![version](https://img.shields.io/badge/v-3.1.0-8b7cf7)](#-quick-start)
 [![license](https://img.shields.io/badge/license-MIT-34d399)](LICENSE)
 [![platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-8b7cf7)](#-quick-start)
 [![tests](https://img.shields.io/badge/tests-63%20passed-34d399)](#)
 [![API](https://img.shields.io/badge/API-OpenAI%20%2B%20Anthropic-22d3ee)](#-connect-a-client)
 [![models](https://img.shields.io/badge/models-GLM--5.4%20·%205.3--Flash-5eead4)](#-connect-a-client)
 
-[Download v3.0.0](https://github.com/Esmail-sarhadi/zcode-gateway/releases/download/v3.0.0-build/ZcodeGateway-Setup-3.0.0.exe) ·
+[Download v3.0.0](https://github.com/Esmail-sarhadi/zcode-gateway/releases/download/v3.1.0/ZcodeGateway-Setup-3.0.0.exe) ·
 [Website](https://esmail-sarhadi.github.io/zcode-gateway/) ·
-[Release notes](https://github.com/Esmail-sarhadi/zcode-gateway/releases/tag/v3.0.0-build) ·
+[Release notes](https://github.com/Esmail-sarhadi/zcode-gateway/releases/tag/v3.1.0) ·
 [Security](SECURITY.md)
 
 *Unofficial, independent project — not affiliated with ZCode or z.ai.*
@@ -123,7 +123,7 @@ folder anywhere.
 </td></tr>
 </table>
 
-> [**Download both from Releases**](https://github.com/Esmail-sarhadi/zcode-gateway/releases/tag/v3.0.0-build) (99 MB + 98 MB)
+> [**Download both from Releases**](https://github.com/Esmail-sarhadi/zcode-gateway/releases/tag/v3.1.0) (99 MB + 98 MB)
 
 ### Linux (headless VPS)
 
@@ -223,7 +223,7 @@ but the provider's limit still applies, so waiting usually saves quota.
 | Doc | What's inside |
 | :--- | :--- |
 | [SECURITY.md](SECURITY.md) | Admin vs client keys, TLS fronting, exposing beyond loopback |
-| [Release notes 3.0.0](https://github.com/Esmail-sarhadi/zcode-gateway/releases/tag/v3.0.0-build) | Everything new in this build + screenshots |
+| [Release notes 3.0.0](https://github.com/Esmail-sarhadi/zcode-gateway/releases/tag/v3.1.0) | Everything new in this build + screenshots |
 | [config.example.yaml](config.example.yaml) | Every option, commented |
 | [generator/](generator/) | Signup pipeline, captcha solvers, claim jobs |
 
