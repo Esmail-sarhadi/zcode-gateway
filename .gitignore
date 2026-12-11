@@ -1,0 +1,74 @@
+# ---- secrets & runtime data (never commit) ----
+/.local/
+config.yaml
+gateway.db
+gateway.db-*
+pool.json
+/accounts/
+logs/
+output/
+generator-data/
+
+# generator runtime
+generator/mail.json
+generator/gmail.json
+generator/login.txt
+generator/output/
+generator/*.out
+generator/*.err
+generator/.pw-*
+
+# mail-worker runtime
+mail-worker/node_modules/
+mail-worker/.wrangler/
+mail-worker/package-lock.json
+
+# captures / diagnostics
+*.har
+captures/
+flows/
+run-*.txt
+run.pid
+docs/BUG-AUDIT-*.md
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+!.env.sample
+mail-worker/.dev.vars
+mail-worker/.dev.vars.*
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- build artifacts ----
+/build/
+/dist/
+/dist-backup*/
+*.spec
+*.new.exe
+
+# ---- os / editors ----
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/
+
+# captcha mint sidecar (built, not committed)
+tools/captcha-mint/node_modules/
+tools/captcha-mint/captcha-mint.exe
+tools/captcha-mint/captcha-mint
+
+# updater stages, checksums and rollback executables are private runtime files
+ZcodeGateway.exe.bak
+ZcodeGateway.exe.backup
+ZcodeGateway.new.exe.sha256
+ZcodeGateway.update-next.exe
+ZcodeGateway.next
