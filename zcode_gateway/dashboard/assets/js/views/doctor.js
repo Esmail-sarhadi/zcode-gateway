@@ -41,6 +41,19 @@ export function mount({ root, signal }) {
   const safeState = el("p", { class: "auto-note", text: "Checking Safe Mode…" });
   let safeMode = { enabled: true, active: false, seconds_left: 0, message: "" };
 
+  const installBtn = button({
+    label: "Install or repair generator tools", variant: "primary", hidden: true,
+    onClick: async () => {
+      installBtn.disabled = true;
+      try {
+        await api.post("/admin/dash/setup/install", {}, { signal });
+        toast("Installation started — Doctor will refresh when it finishes", "ok");
+        await refresh();
+      } catch (error) { toast("Could not start installation: " + error.message, "err"); }
+      finally { if (!disposed) installBtn.disabled = false; }
+    },
+  });
+
   const repairAll = button({
     label: "Repair what is safe", variant: "primary",
     onClick: async () => {
@@ -169,7 +182,20 @@ export function mount({ root, signal }) {
     ]),
   });
 
+  let readiness = null;
+  async function loadReadiness() {
+    try { readiness = await api.get("/admin/dash/doctor", { signal }); }
+    catch (_) { readiness = null; }
+    if (readiness && installBtn.isConnected) {
+      const needs = (readiness.sections || []).flatMap(s => s.items || [])
+        .filter(i => i.status === "missing" || i.status === "error").length;
+      installBtn.hidden = !(needs > 0 || readiness.repairable);
+      installBtn.title = needs ? needs + " generator check(s) need attention" : "";
+    }
+  }
+
   async function refresh() {
+    await loadReadiness();
     try {
       const data = await api.get(DOCTOR, { signal });
       fill(summary, el("div", { class: "row" }, [
@@ -177,7 +203,7 @@ export function mount({ root, signal }) {
               data.overall === "blocked" ? "Setup blocked" : "Needs attention",
               data.overall === "ok" ? "ok" : data.overall === "blocked" ? "err" : "warn"),
         el("span", { class: "muted text-sm", text: (data.failed || []).length + " check(s) need work" }),
-        el("span", { class: "spacer" }), repairAll,
+        el("span", { class: "spacer" }), installBtn, repairAll,
       ]));
       fill(checks, Object.entries(data.checks || {}).map(([name, value]) => checkCard(name, value)));
     } catch (error) {
